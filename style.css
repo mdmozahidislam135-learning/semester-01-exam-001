@@ -1,11 +1,4 @@
 
-/* =====================================
-   GREEN LEAF CAFE
-   CUSTOM CSS STYLESHEET
-===================================== */
-
-
-/* 1. GLOBAL SETTINGS */
 
 * {
     box-sizing: border-box;
@@ -30,7 +23,7 @@ img {
 }
 
 
-/* 2. COMMON CONTAINER */
+
 
 .container {
     width: min(1100px, calc(100% - 32px));
@@ -39,7 +32,7 @@ img {
 }
 
 
-/* 3. HEADER AND NAVIGATION */
+
 
 .site-header {
     background-color: #ffffff;
@@ -93,7 +86,7 @@ img {
 }
 
 
-/* 4. HERO SECTION */
+
 
 .hero-section {
     min-height: 450px;
@@ -138,7 +131,7 @@ img {
 }
 
 
-/* 5. COMMON SECTION HEADING */
+
 
 .section-heading {
     max-width: 650px;
@@ -161,7 +154,7 @@ img {
 }
 
 
-/* 6. MENU SECTION */
+
 
 .menu-section {
     padding-top: 75px;
@@ -224,7 +217,7 @@ img {
 }
 
 
-/* 7. OPENING HOURS SECTION */
+
 
 .hours-section {
     background-color: #f8f8f8;
@@ -357,7 +350,7 @@ img {
 }
 
 
-/* 9. FOOTER */
+
 
 .footer {
     background-color: #1f2937;
@@ -371,7 +364,7 @@ img {
 }
 
 
-/* 10. TABLET RESPONSIVENESS */
+
 
 @media (max-width: 850px) {
 
@@ -390,7 +383,7 @@ img {
 }
 
 
-/* 11. MOBILE RESPONSIVENESS */
+
 
 @media (max-width: 600px) {
 
@@ -444,7 +437,7 @@ img {
 }
 
 
-/* 12. EXTRA SMALL SCREENS - 360px */
+
 
 @media (max-width: 360px) {
 
