@@ -1,0 +1,433 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Green Leaf Cafe</title>
+
+   
+    <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+
+   
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        rose: {
+                            600: '#e11d48',
+                            700: '#be123c'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+   
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body class="bg-white text-gray-800">
+
+   
+    <header class="site-header">
+
+        <nav class="container nav-container" aria-label="Main navigation">
+
+            <a href="#home" class="brand text-rose-700">
+                Green Leaf Cafe
+            </a>
+
+        
+            <div class="nav-links">
+
+                <a href="#menu" class="hover:text-rose-700">
+                    Menu
+                </a>
+
+                <a href="#hours" class="hover:text-rose-700">
+                    Hours
+                </a>
+
+                <a href="#booking" class="nav-booking">
+                    Book a Table
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+   
+    <main>
+
+
+        <section id="home" class="hero-section">
+
+            <div class="hero-content">
+
+                <p class="hero-subtitle">
+                    WELCOME TO GREEN LEAF CAFE
+                </p>
+
+                <h1 class="text-4xl md:text-6xl font-bold">
+                    Fresh Food, Natural Taste
+                </h1>
+
+                <p class="hero-description">
+                    Enjoy fresh, delicious and healthy food
+                    in a relaxing atmosphere.
+                </p>
+
+                <a href="#booking"
+                   class="inline-block bg-rose-600 hover:bg-rose-700
+                   text-white font-semibold rounded-full px-8 py-3">
+
+                    Book a Table
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <section id="menu" class="menu-section container">
+
+
+            <div class="section-heading">
+
+                <p class="section-subtitle">
+                    FRESH & DELICIOUS
+                </p>
+
+                <h2 class="text-3xl font-bold text-gray-900">
+                    Our Menu
+                </h2>
+
+                <p>
+                    Explore our delicious selection of freshly
+                    prepared dishes.
+                </p>
+
+            </div>
+
+
+
+            <div class="menu-grid">
+
+
+              
+
+                <article class="menu-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=80"
+                        alt="Fresh vegetable salad"
+                        loading="lazy"
+                    >
+
+                    <div class="menu-card-content">
+
+                        <h3>
+                            Fresh Green Salad
+                        </h3>
+
+                        <p>
+                            A refreshing mix of fresh vegetables
+                            served with homemade dressing.
+                        </p>
+
+                        <p class="menu-price">
+                            ৳350
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+               
+
+                <article class="menu-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80"
+                        alt="Grilled chicken dish"
+                        loading="lazy"
+                    >
+
+                    <div class="menu-card-content">
+
+                        <h3>
+                            Grilled Chicken
+                        </h3>
+
+                        <p>
+                            Juicy grilled chicken served with
+                            fresh vegetables and special sauce.
+                        </p>
+
+                        <p class="menu-price">
+                            ৳550
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+               
+
+                <article class="menu-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=900&q=80"
+                        alt="Healthy food bowl"
+                        loading="lazy"
+                    >
+
+                    <div class="menu-card-content">
+
+                        <h3>
+                            Healthy Food Bowl
+                        </h3>
+
+                        <p>
+                            A balanced bowl of nutritious ingredients
+                            packed with natural flavours.
+                        </p>
+
+                        <p class="menu-price">
+                            ৳450
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+
+      
+
+        <section id="hours" class="hours-section">
+
+            <div class="container hours-container">
+
+                <div class="section-heading">
+
+                    <p class="section-subtitle">
+                        VISIT US
+                    </p>
+
+                    <h2 class="text-3xl font-bold text-gray-900">
+                        Opening Hours
+                    </h2>
+
+                    <p>
+                        We look forward to welcoming you.
+                    </p>
+
+                </div>
+
+
+                <div class="hours-table-wrapper">
+
+                    <table class="hours-table">
+
+                        <caption class="sr-only">
+                            Green Leaf Cafe weekly opening hours
+                        </caption>
+
+                        <thead>
+
+                            <tr>
+                                <th scope="col">Day</th>
+                                <th scope="col">Opening Hours</th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>Sat–Wed</td>
+                                <td>9:00–22:00</td>
+                            </tr>
+
+                            <tr>
+                                <td>Thursday</td>
+                                <td>9:00–23:00</td>
+                            </tr>
+
+                            <tr>
+                                <td>Friday</td>
+                                <td>14:00–23:00</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+     
+        <section id="booking" class="booking-section container">
+
+            <div class="section-heading">
+
+                <p class="section-subtitle">
+                    RESERVE YOUR SEAT
+                </p>
+
+                <h2 class="text-3xl font-bold text-gray-900">
+                    Book a Table
+                </h2>
+
+                <p>
+                    Make a reservation and enjoy your favourite dishes.
+                </p>
+
+            </div>
+
+
+           
+
+            <form class="booking-form" action="#" method="get">
+
+
+                <div class="form-group">
+
+                    <label for="name">
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        required
+                    >
+
+                </div>
+
+
+              
+
+                <div class="form-group">
+
+                    <label for="email">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        autocomplete="email"
+                        required
+                    >
+
+                </div>
+
+
+             
+
+                <div class="form-group">
+
+                    <label for="date">
+                        Booking Date
+                    </label>
+
+                    <input
+                        type="date"
+                        id="date"
+                        name="date"
+                        required
+                    >
+
+                </div>
+
+
+
+                <div class="form-group">
+
+                    <label for="guests">
+                        Number of Guests
+                    </label>
+
+                    <select
+                        id="guests"
+                        name="guests"
+                        required
+                    >
+
+                        <option value="" selected disabled>
+                            Select number of guests
+                        </option>
+
+                        <option value="1">1 Guest</option>
+                        <option value="2">2 Guests</option>
+                        <option value="3">3 Guests</option>
+                        <option value="4">4 Guests</option>
+                        <option value="5">5 Guests</option>
+                        <option value="6">6 Guests</option>
+                        <option value="7">7 Guests</option>
+                        <option value="8">8 Guests</option>
+                        <option value="9">9 Guests</option>
+                        <option value="10">10 Guests</option>
+
+                    </select>
+
+                </div>
+
+
+              
+
+                <button
+                    type="submit"
+                    class="submit-button bg-rose-600 hover:bg-rose-700"
+                >
+                    Confirm Booking
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+
+    <footer class="footer">
+
+        <p>
+            &copy; 2026 Green Leaf Cafe - Built by
+            YOUR FULL NAME (Roll YOUR ROLL NUMBER)
+        </p>
+
+    </footer>
+
+
+</body>
+</html>
